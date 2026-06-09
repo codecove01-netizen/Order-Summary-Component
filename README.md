@@ -94,7 +94,7 @@ This project helped me strengthen my understanding of:
 
 ## 🎯 The Challenge
 
-- Build out this social links profile and get it looking as close to the design as possible.
+- Build out this Order Summary Component and get it looking as close to the design as possible.
 -  Users should be able to: See hover states for interactive elements
 -  Try estimating the time it will take for you to build the project. Then see if the time taken matches up to your estimate.
 
